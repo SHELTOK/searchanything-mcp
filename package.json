@@ -29,7 +29,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/diamondlee2015-cmd/searchanything-mcp.git"
+    "url": "https://github.com/SHELTOK/searchanything-mcp.git"
   },
   "homepage": "https://searchanything-web.vercel.app/docs#mcp",
   "license": "MIT"
