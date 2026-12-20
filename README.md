@@ -14,6 +14,13 @@ Built for **Claude Code**, **Cursor**, **n8n**, and autonomous B2B workflows tha
   - `check_domain_mx` — Fast DoH DNS/MX, SPF, DMARC & ESP strictness lookup with zero HTML scraping.
 - **Fair Metering**: Zero credits charged when a target domain is unreachable or returns no actionable contact signals.
 
+## Positioning & Scope (Not a Generic Web Search MCP)
+
+`searchanything-mcp` is **not** a general web-search or full-page crawler (like Tavily, Exa, or Firecrawl). It is a **B2B outbound pre-flight guard and domain enrichment MCP**—a zero-install, Fair-Metering alternative or companion to ZeroBounce, Hunter, and Apollo for autonomous outbound agents:
+
+- **Where it wins:** Instant Streamable HTTP setup (no BYOK card required to test—anonymous 10 req/hr demo + 50 free domains), `0`-credit `check_domain_mx` and Fair Metering (no signal = no credit charged), token-lean JSON, enterprise SEG detection (Mimecast/Proofpoint), and built-in compliance blocks (`legal@`, `dpo@`, `abuse@`, personal social domains).
+- **Honest scope:** Relies on live public corporate websites and DoH DNS rather than a pre-built contact database or intrusive SMTP catch-all probing—coverage depends on contact signals published on the target company's public site.
+
 ## Compliance & Risk Guardrails
 
 - **Public Company Websites Only**: Hard blocklist rejects personal social-media and messaging domains (`x.com`, `twitter.com`, `linkedin.com`, `facebook.com`, `instagram.com`, `tiktok.com`, `xiaohongshu.com`, etc.) to avoid personal data & anti-scraping litigation exposure (ECPA/CIPA/GDPR).
